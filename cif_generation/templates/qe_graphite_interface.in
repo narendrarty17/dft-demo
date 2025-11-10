@@ -1,0 +1,15 @@
+# QE input template: MgH2 on Graphite interface
+&control
+  calculation='relax'
+  prefix='mgh2_graphite'
+  outdir='./'
+  pseudo_dir='./pseudos'
+/
+&system
+  ibrav=0
+  nat=  # fill in
+  ntyp= # fill in
+  ecutwfc=60
+  ecutrho=480
+/
+... (fill positions after structure creation)

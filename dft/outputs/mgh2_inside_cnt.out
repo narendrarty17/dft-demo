@@ -1,0 +1,203 @@
+
+     Program PWSCF v.7.4 starts on  2Nov2025 at 13:56:48 
+
+     This program is part of the open-source Quantum ESPRESSO suite
+     for quantum simulation of materials; please cite
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 21 395502 (2009);
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 29 465901 (2017);
+         "P. Giannozzi et al., J. Chem. Phys. 152 154105 (2020);
+          URL http://www.quantum-espresso.org", 
+     in publications or presentations arising from this work. More details at
+     http://www.quantum-espresso.org/quote
+
+     Parallel version (MPI), running on     1 processors
+
+     MPI processes distributed on     1 nodes
+     6761 MiB available memory on the printing compute node when the environment starts
+
+     Reading input from dft/inputs/mgh2_inside_cnt.in
+
+     Current dimensions of program PWSCF are:
+     Max number of different atomic species (ntypx) = 10
+     Max number of k-points (npk) =  40000
+     Max angular momentum in pseudopotentials (lmaxx) =  4
+     file C.pbe-n-kjpaw_psl.1.0.0.UPF: wavefunction(s)  2S 2P renormalized
+     file Mg.pbe-n-kjpaw_psl.0.3.0.UPF: wavefunction(s)  3S renormalized
+
+     Subspace diagonalization in iterative solution of the eigenvalue problem:
+     a serial algorithm will be used
+
+
+     G-vector sticks info
+     --------------------
+     sticks:   dense  smooth     PW     G-vecs:    dense   smooth      PW
+     Sum      224419  112249  33193              4853535  1717511  275725
+
+     Using Slab Decomposition
+
+
+
+     bravais-lattice index     =            0
+     lattice parameter (alat)  =      82.3667  a.u.
+     unit-cell volume          =   27329.5864 (a.u.)^3
+     number of atoms/cell      =           46
+     number of atomic types    =            3
+     number of electrons       =       168.00
+     number of Kohn-Sham states=           84
+     kinetic-energy cutoff     =      60.0000  Ry
+     charge density cutoff     =     480.0000  Ry
+     scf convergence threshold =      1.0E-06
+     mixing beta               =       0.7000
+     number of iterations used =            8  plain     mixing
+     energy convergence thresh.=      1.0E-04
+     force convergence thresh. =      1.0E-03
+     Exchange-correlation= SLA  PW   PBX  PBC
+                           (   1   4   3   4   0   0   0)
+     nstep                     =           50
+
+
+     celldm(1)=  82.366737  celldm(2)=   0.000000  celldm(3)=   0.000000
+     celldm(4)=   0.000000  celldm(5)=   0.000000  celldm(6)=   0.000000
+
+     crystal axes: (cart. coord. in units of alat)
+               a(1) = (   1.000000   0.000000   0.000000 )  
+               a(2) = (  -0.500000   0.866025   0.000000 )  
+               a(3) = (   0.000000   0.000000   0.056474 )  
+
+     reciprocal axes: (cart. coord. in units 2 pi/alat)
+               b(1) = (  1.000000  0.577350 -0.000000 )  
+               b(2) = (  0.000000  1.154701  0.000000 )  
+               b(3) = (  0.000000 -0.000000 17.707333 )  
+
+
+     PseudoPot. # 1 for C  read from file:
+     downloaded_files/pseudos/C.pbe-n-kjpaw_psl.1.0.0.UPF
+     MD5 check sum: 5d2aebdfa2cae82b50a7e79e9516da0f
+     Pseudo is Projector augmented-wave + core cor, Zval =  4.0
+     Generated using "atomic" code by A. Dal Corso  v.5.1
+     Shape of augmentation charge: PSQ
+     Using radial grid of 1073 points,  4 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+     Q(r) pseudized with 0 coefficients 
+
+
+     PseudoPot. # 2 for H  read from file:
+     downloaded_files/pseudos/H.pbe-rrkjus_psl.1.0.0.UPF
+     MD5 check sum: f52b6d4d1c606e5624b1dc7b2218f220
+     Pseudo is Ultrasoft, Zval =  1.0
+     Generated using "atomic" code by A. Dal Corso  v.5.1
+     Using radial grid of  929 points,  2 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+     Q(r) pseudized with 0 coefficients 
+
+
+     PseudoPot. # 3 for Mg read from file:
+     downloaded_files/pseudos/Mg.pbe-n-kjpaw_psl.0.3.0.UPF
+     MD5 check sum: 24ecedc7f3e3cbe212e682f4413594e4
+     Pseudo is Projector augmented-wave + core cor, Zval =  2.0
+     Generated using "atomic" code by A. Dal Corso  v.5.0.99 svn rev. 10869
+     Shape of augmentation charge: PSQ
+     Using radial grid of 1129 points,  4 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+     Q(r) pseudized with 0 coefficients 
+
+
+     atomic species   valence    mass     pseudopotential
+     C                 4.00    12.01100     C ( 1.00)
+     H                 1.00     1.00800     H ( 1.00)
+     Mg                2.00    24.30500     Mg( 1.00)
+
+     No symmetry found
+
+
+
+   Cartesian axes
+
+     site n.     atom                  positions (alat units)
+         1        C      tau(   1) = (   0.4059000   0.4330127   0.0000000  )
+         2        C      tau(   2) = (   0.4025000   0.4654021   0.0000000  )
+         3        C      tau(   3) = (   0.3982000   0.4811637   0.0282369  )
+         4        C      tau(   4) = (   0.3850000   0.5109550   0.0282369  )
+         5        C      tau(   5) = (   0.3761000   0.5246382   0.0000000  )
+         6        C      tau(   6) = (   0.3543000   0.5488869   0.0000000  )
+         7        C      tau(   7) = (   0.3416000   0.5591060   0.0282369  )
+         8        C      tau(   8) = (   0.3134000   0.5753873   0.0282369  )
+         9        C      tau(   9) = (   0.2981000   0.5812763   0.0000000  )
+        10        C      tau(  10) = (   0.2663000   0.5880312   0.0000000  )
+        11        C      tau(  11) = (   0.2500000   0.5888973   0.0282369  )
+        12        C      tau(  12) = (   0.2176000   0.5854332   0.0282369  )
+        13        C      tau(  13) = (   0.2018000   0.5812763   0.0000000  )
+        14        C      tau(  14) = (   0.1721000   0.5679395   0.0000000  )
+        15        C      tau(  15) = (   0.1584000   0.5591060   0.0282369  )
+        16        C      tau(  16) = (   0.1342000   0.5372822   0.0282369  )
+        17        C      tau(  17) = (   0.1239000   0.5246382   0.0000000  )
+        18        C      tau(  18) = (   0.1076000   0.4964058   0.0000000  )
+        19        C      tau(  19) = (   0.1018000   0.4811637   0.0282369  )
+        20        C      tau(  20) = (   0.0950000   0.4492940   0.0282369  )
+        21        C      tau(  21) = (   0.0941000   0.4330127   0.0000000  )
+        22        C      tau(  22) = (   0.0975000   0.4006234   0.0000000  )
+        23        C      tau(  23) = (   0.1018000   0.3848617   0.0282369  )
+        24        C      tau(  24) = (   0.1150000   0.3550704   0.0282369  )
+        25        C      tau(  25) = (   0.1239000   0.3413872   0.0000000  )
+        26        C      tau(  26) = (   0.1457000   0.3171385   0.0000000  )
+        27        C      tau(  27) = (   0.1584000   0.3069194   0.0282369  )
+        28        C      tau(  28) = (   0.1866000   0.2906381   0.0282369  )
+        29        C      tau(  29) = (   0.2019000   0.2847492   0.0000000  )
+        30        C      tau(  30) = (   0.2337000   0.2779942   0.0000000  )
+        31        C      tau(  31) = (   0.2500000   0.2771281   0.0282369  )
+        32        C      tau(  32) = (   0.2824000   0.2805922   0.0282369  )
+        33        C      tau(  33) = (   0.2982000   0.2847492   0.0000000  )
+        34        C      tau(  34) = (   0.3279000   0.2980859   0.0000000  )
+        35        C      tau(  35) = (   0.3416000   0.3069194   0.0282369  )
+        36        C      tau(  36) = (   0.3658000   0.3287432   0.0282369  )
+        37        C      tau(  37) = (   0.3761000   0.3413872   0.0000000  )
+        38        C      tau(  38) = (   0.3924000   0.3696196   0.0000000  )
+        39        C      tau(  39) = (   0.3982000   0.3848617   0.0282369  )
+        40        C      tau(  40) = (   0.4050000   0.4167314   0.0282369  )
+        41        H      tau(  41) = (   0.2538189   0.4368316   0.0532675  )
+        42        H      tau(  42) = (   0.2422125   0.4886457   0.0314431  )
+        43        H      tau(  43) = (   0.2940266   0.4770393   0.0532675  )
+        44        H      tau(  44) = (   0.3056330   0.4252252   0.0314431  )
+        45        Mg     tau(  45) = (   0.2221087   0.4051214   0.0532675  )
+        46        Mg     tau(  46) = (   0.2739228   0.4569355   0.0314431  )
+
+     number of k points=    10
+                       cart. coord. in units 2pi/alat
+        k(    1) = (   0.0000000   0.0000000   0.0000000), wk =   0.1111111
+        k(    2) = (   0.0000000   0.0000000   0.9837407), wk =   0.2222222
+        k(    3) = (   0.0000000   0.0000000   1.9674814), wk =   0.2222222
+        k(    4) = (   0.0000000   0.0000000   2.9512222), wk =   0.2222222
+        k(    5) = (   0.0000000   0.0000000   3.9349629), wk =   0.2222222
+        k(    6) = (   0.0000000   0.0000000   4.9187036), wk =   0.2222222
+        k(    7) = (   0.0000000   0.0000000   5.9024443), wk =   0.2222222
+        k(    8) = (   0.0000000   0.0000000   6.8861850), wk =   0.2222222
+        k(    9) = (   0.0000000   0.0000000   7.8699257), wk =   0.2222222
+        k(   10) = (   0.0000000   0.0000000  -8.8536665), wk =   0.1111111
+
+     Dense  grid:  4853535 G-vectors     FFT dimensions: ( 576, 576,  36)
+
+     Smooth grid:  1717511 G-vectors     FFT dimensions: ( 432, 432,  24)
+
+     Estimated max dynamical RAM per process >      18.77 GB
+
+     Initial potential from superposition of free atoms
+
+     starting charge     167.9965, renormalised to     168.0000
+
+     negative rho (up, down):  2.259E-03 0.000E+00
+     Starting wfcs are  172 randomized atomic wfcs
+     Checking if some PAW data can be deallocated... 
+
+     total cpu time spent up to now is     1236.1 secs
+
+     Self-consistent Calculation
+
+     iteration #  1     ecut=    60.00 Ry     beta= 0.70
+(null): Forwarding signal 18 to job

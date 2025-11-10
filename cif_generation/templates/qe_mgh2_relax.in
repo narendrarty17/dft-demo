@@ -1,0 +1,31 @@
+&control
+  calculation = 'relax'
+  prefix = 'mgh2'
+  outdir = './'
+  pseudo_dir = './pseudos'
+/
+&system
+  ibrav= 0
+  nat = 3
+  ntyp = 2
+  ecutwfc = 60
+  ecutrho = 480
+/
+&electrons
+  conv_thr = 1.0d-8
+/
+&ions
+  ion_dynamics = 'bfgs'
+/
+ATOMIC_SPECIES
+  Mg 24.305 Mg.pbe-spn-rrkjus.UPF
+  H  1.008  H.pbe-rrkjus.UPF
+
+ATOMIC_POSITIONS crystal
+# placeholder positions
+Mg 0.000 0.000 0.000
+H  0.250 0.250 0.250
+H  0.750 0.750 0.750
+
+K_POINTS automatic
+6 6 6 0 0 0
